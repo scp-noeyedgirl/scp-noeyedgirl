@@ -15,6 +15,11 @@ $${\color{#c05b76}\textsf{3rd year CS student in DLSU, majoring in cybersecurity
 <p align="center"><img src="assets/about.svg" width="460" alt="about me"></p>
 
 <p align="center">
+  <a href="https://github.com/20-ash/fcfs-os-emulator"><img src="assets/cards/fcfs-os-emulator.svg" alt="20-ash/fcfs-os-emulator"></a>
+  <a href="https://github.com/ryzdevl/CCAPDEV-MCO-CLONE"><img src="assets/cards/ccapdev-mco-clone.svg" alt="ryzdevl/CCAPDEV-MCO-CLONE"></a>
+</p>
+
+<p align="center">
   <img src="assets/stickers/effects-note.svg" width="66" height="71.8" alt="Note">
   <a href="https://www.youtube.com/watch?v=yfzsBA5dZdE"><img src="assets/music/fade-into-you.svg" alt="Fade Into You"></a>
 </p>
