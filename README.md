@@ -2,11 +2,15 @@
 
 $${\color{#c05b76}\textsf{3rd year CS student in DLSU, majoring in cybersecurity  • frontend fiend  • artist on the side}}$$
 
-<p align="center"><img src="assets/room.svg" width="1" alt="my room"></p>
+<p align="center"><img src="assets/room.svg" width="100%" alt="my room"></p>
 
 <p align="center"><img src="assets/stickers/lines-garland-x12.svg" width="100%" alt="Garland"></p>
 
-<p align="center"><a href="mailto:r.beatrice.bcr@gmail.com"><img src="assets/links/mail.svg" alt="Mail"></a></p>
+<p align="center">
+  <a href="https://github.com/scp-noeyedgirl"><img src="assets/links/github.svg" alt="GitHub"></a>
+  <a href="https://linkedin.com/in/beatrice-roldan-733076293"><img src="assets/links/linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:r.beatrice.bcr@gmail.com"><img src="assets/links/mail.svg" alt="Mail"></a>
+</p>
 
 <p align="center"><img src="assets/about.svg" width="460" alt="about me"></p>
 
