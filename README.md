@@ -2,7 +2,7 @@
 
 $${\color{#c05b76}\textsf{3rd year CS student in DLSU, majoring in cybersecurity  • frontend fiend  • artist on the side}}$$
 
-<p align="center"><img src="assets/room.svg" width="100%" alt="my room"></p>
+<p align="center"><img src="assets/room.svg" width="60%" alt="my room"></p>
 
 <p align="center"><img src="assets/stickers/lines-garland-x12.svg" width="100%" alt="Garland"></p>
 
