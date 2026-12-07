@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="139.24" viewBox="-12.383866744995117 -50.38386674499512 22.767733489990235 24.767733489990235" shape-rendering="crispEdges" aria-hidden="true"><style>
+  .fx-bob { animation: bob 2.4s steps(3) infinite; animation-delay: var(--bob-delay, 0s); }
+  @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+  @media (prefers-reduced-motion: reduce) {
+  .fx-bob { animation: none; }
+  }
+</style><g transform="translate(0 -30)"><g class="fx-bob"><g transform="scale(2)"><path fill="#4a3626" d="m0-8h1v1h-1m0 0h2v1h-2m2 0h1v1h-1m-2-1h1v3h-1m-3 0h3v1h-3m-1 0h1v1h-1m3-1h1v1h-1m-2 0h2v1h-2"/><path fill="#9e90cf" d="m-3-2h2v1h-2"/></g></g></g></svg>

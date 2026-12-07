@@ -1,16 +1,16 @@
-## Hi there 👋
+<h1 align="center">Hi , I'm Bea (｡ゝᴗ•) ᯓᡣ𐭩 </h1>
 
-<!--
-**scp-noeyedgirl/scp-noeyedgirl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+$${\color{#c05b76}\textsf{3rd year CS student in DLSU, majoring in cybersecurity  • frontend fiend  • artist on the side}}$$
 
-Here are some ideas to get you started:
+<p align="center"><img src="assets/room.svg" width="1" alt="my room"></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><img src="assets/stickers/lines-garland-x12.svg" width="100%" alt="Garland"></p>
+
+<p align="center"><a href="mailto:r.beatrice.bcr@gmail.com"><img src="assets/links/mail.svg" alt="Mail"></a></p>
+
+<p align="center"><img src="assets/about.svg" width="460" alt="about me"></p>
+
+<p align="center">
+  <img src="assets/stickers/effects-note.svg" width="66" height="71.8" alt="Note">
+  <a href="https://www.youtube.com/watch?v=yfzsBA5dZdE"><img src="assets/music/fade-into-you.svg" alt="Fade Into You"></a>
+</p>
